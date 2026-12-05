@@ -27,3 +27,21 @@ uav-mango-harvesting-ai/
 ├── framework/
 │   └── uav_config.py         # Modular sensor configuration and mission logic
 └── requirements.txt          # Python dependencies
+```
+## Tech Stack
+- **Deep Learning & Computer Vision:** Python, PyTorch, Ultralytics YOLOv8, OpenCV
+- **Dataset & Annotation:** LabelImg, Roboflow
+- **Simulation & Visualization:** Streamlit, MATLAB, NumPy, Matplotlib
+
+## Quickstart
+```bash
+git clone https://github.com/praphulc/uav-mango-harvesting-ai.git
+cd uav-mango-harvesting-ai
+pip install -r requirements.txt
+```
+
+Train and evaluate the YOLOv8n model (ensure your dataset and `source.yaml` are in the working directory):
+```bash
+python detection/skeletonforyolo.py
+```
+
